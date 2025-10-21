@@ -8,7 +8,7 @@ Grayson Passey - gpassey
 
 # Project Part 2 Deliverables:
 
-[User Stories](https://github.com/CMPUT301F25basket/shopping-basket/wiki/User-Stories)
+[User Stories](https://github.com/orgs/CMPUT301F25basket/projects/1/views/1)
 
 [Interface Mockups](https://github.com/CMPUT301F25basket/shopping-basket/wiki/Interface-Mockups)
 
