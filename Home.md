@@ -10,6 +10,8 @@ Gautam Baiju - kavalloo
 
 Aly Elathy- aelathy
 
+Duc Hoang Chau Ngo - duchoang
+
 
 ## Project Part 2 Deliverables:
 
