@@ -2,7 +2,7 @@
 
 ## Team members:
 
-Abdul Basit - basit1
+Abdul Basit - basit1\n
 Grayson Passey - gpassey
 
 
