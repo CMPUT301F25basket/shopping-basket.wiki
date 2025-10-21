@@ -1,12 +1,12 @@
-## Welcome to the shopping-basket wiki!
+# Welcome to the shopping-basket wiki!
 
-# Team members:
+## Team members:
 
 Grayson Passey - gpassey
 
 
 
-# Project Part 2 Deliverables:
+## Project Part 2 Deliverables:
 
 [User Stories](https://github.com/orgs/CMPUT301F25basket/projects/1/views/1)
 
