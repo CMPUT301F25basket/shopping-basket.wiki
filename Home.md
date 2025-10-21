@@ -8,6 +8,7 @@ Grayson Passey - gpassey
 
 Gautam Baiju - kavalloo
 
+Aly Elathy- aelathy
 
 
 ## Project Part 2 Deliverables:
