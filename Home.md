@@ -16,3 +16,5 @@ Grayson Passey - gpassey
 
 [CRC Cards](https://github.com/CMPUT301F25basket/shopping-basket/wiki/CRC-Cards)
 
+[Stories to Implement for Halfway Checkpoint](https://github.com/CMPUT301F25basket/shopping-basket/wiki/Stories-to-Implement-for-Halfway-Checkpoint)
+
