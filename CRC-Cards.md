@@ -1,6 +1,6 @@
-<img width="523" height="1201" alt="CRC3 drawio" src="https://github.com/user-attachments/assets/6e2483c8-5bd5-43de-9d0a-38bc524ee9ea" />
-<img width="523" height="861" alt="CRC4 drawio" src="https://github.com/user-attachments/assets/899fd0fb-9a0b-46df-abd4-294a7a870f0a" />
-<img width="631" height="1441" alt="CRC6 drawio" src="https://github.com/user-attachments/assets/3e3986cd-9aff-43ef-96c4-dd85e3fe3a72" />
-<img width="2561" height="1511" alt="CRC7 drawio" src="https://github.com/user-attachments/assets/ddd3d385-7b72-4120-b4b0-b24376c47b8a" />
-<img width="522" height="551" alt="CRC8 drawio" src="https://github.com/user-attachments/assets/69982fb1-a1ac-4834-87f4-af8aee527ec6" />
-<img width="621" height="1361" alt="CRC10 drawio" src="https://github.com/user-attachments/assets/4d3ac1ca-8472-4a29-bbf2-941f88cc5234" />
+<img width="523" height="1201" alt="CRC3 drawio" src="https://github.com/user-attachments/assets/5c49b781-cc83-4960-a3da-c2898321eb64" />
+<img width="523" height="861" alt="CRC4 drawio" src="https://github.com/user-attachments/assets/116d4e2a-0d60-49c1-81f5-1d384df2eb8b" />
+<img width="631" height="1441" alt="CRC6 drawio" src="https://github.com/user-attachments/assets/52d1c3cf-eefc-41fb-aa0b-b27450ad6750" />
+<img width="621" height="1711" alt="CRC7 drawio" src="https://github.com/user-attachments/assets/4ec02ea6-1e6d-48f8-b9aa-d25351d8b7a2" />
+<img width="522" height="551" alt="CRC8 drawio" src="https://github.com/user-attachments/assets/124d7813-4240-4a8e-84c1-f93ac839c64c" />
+<img width="621" height="1361" alt="CRC10 drawio" src="https://github.com/user-attachments/assets/54c52cf0-2b8d-42f0-af1f-5e1f14a0ea6e" />
