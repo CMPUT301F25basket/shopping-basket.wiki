@@ -4,7 +4,7 @@
 
 Abdul Basit - basit1
 
-Grayson Passey - gpassey
+Grayson Passey - gpassey - gray-png
 
 Gautam Baiju - kavalloo
 
