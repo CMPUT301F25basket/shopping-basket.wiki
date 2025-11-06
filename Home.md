@@ -25,3 +25,22 @@ Duc Hoang Chau Ngo - duchoang - chauu335
 
 [Stories to Implement for Halfway Checkpoint](https://github.com/CMPUT301F25basket/shopping-basket/wiki/Stories-to-Implement-for-Halfway-Checkpoint)
 
+
+
+## Project Part 3 Deliverables:
+
+[UML Diagram](https://github.com/CMPUT301F25basket/shopping-basket/wiki/UML-Diagram)
+
+[Code Base](https://github.com/CMPUT301F25basket/shopping-basket)
+
+Responsibilities:
+
+Abdul Basit - basit1 ->
+
+Aly Elathy- aelathy ->
+
+Duc Hoang Chau Ngo - duchoang - chauu335 ->
+
+Gautam Baiju - kavalloo ->
+
+Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes, wiki setup and formatting
