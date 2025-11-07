@@ -35,7 +35,7 @@ Duc Hoang Chau Ngo - duchoang - chauu335
 
 Responsibilities:
 
-Abdul Basit - basit1 ->
+Abdul Basit - basit1 -> Completing and Debugging Classes to match structure, Creating UMLs
 
 Aly Elathy- aelathy -> aelathyualberta -> Intent UI Testing
 
