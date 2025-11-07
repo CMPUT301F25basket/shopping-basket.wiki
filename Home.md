@@ -37,10 +37,10 @@ Responsibilities:
 
 Abdul Basit - basit1 -> Completing and Debugging Classes to match structure, Creating XMLs
 
-Aly Elathy- aelathy -> aelathyualberta -> Intent UI Testing
+Aly Elathy- aelathy -> aelathyualberta -> Intent UI Testing , Creating UML
 
 Duc Hoang Chau Ngo - duchoang - chauu335 -> Creating layouts and fragment view classes
 
-Gautam Baiju - kavalloo -> Creating Fragments and authenticator
+Gautam Baiju - kavalloo -> Creating UML and Fragments
 
 Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes, wiki setup and formatting
