@@ -8,7 +8,7 @@ Grayson Passey - gpassey - gray-png
 
 Gautam Baiju - kavalloo - g8ku
 
-Aly Elathy- aelathy
+Aly Elathy- aelathy - aelathyualberta
 
 Duc Hoang Chau Ngo - duchoang - chauu335
 
@@ -37,7 +37,7 @@ Responsibilities:
 
 Abdul Basit - basit1 ->
 
-Aly Elathy- aelathy ->
+Aly Elathy- aelathy -> aelathyualberta -> Intent UI Testing
 
 Duc Hoang Chau Ngo - duchoang - chauu335 ->
 
