@@ -39,7 +39,7 @@ Abdul Basit - basit1 -> Completing and Debugging Classes to match structure, Cre
 
 Aly Elathy- aelathy -> aelathyualberta -> Intent UI Testing
 
-Duc Hoang Chau Ngo - duchoang - chauu335 ->
+Duc Hoang Chau Ngo - duchoang - chauu335 -> Creating layouts and fragment view classes
 
 Gautam Baiju - kavalloo -> Creating Fragments and authenticator
 
