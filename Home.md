@@ -41,6 +41,6 @@ Aly Elathy- aelathy -> aelathyualberta -> Intent UI Testing
 
 Duc Hoang Chau Ngo - duchoang - chauu335 ->
 
-Gautam Baiju - kavalloo ->
+Gautam Baiju - kavalloo -> Creating Fragments and authenticator
 
 Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes, wiki setup and formatting
