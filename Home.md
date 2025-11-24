@@ -44,3 +44,17 @@ Duc Hoang Chau Ngo - duchoang - chauu335 -> Creating layouts and fragment view c
 Gautam Baiju - kavalloo -> Creating UML and Fragments
 
 Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes, wiki setup and formatting
+
+
+
+## Project Part 4 Deliverables:
+
+Abdul Basit - basit1 ->
+
+Aly Elathy- aelathy ->
+
+Duc Hoang Chau Ngo - duchoang - chauu335 ->
+
+Gautam Baiju - kavalloo ->
+
+Grayson Passey - gpassey - gray-png ->
