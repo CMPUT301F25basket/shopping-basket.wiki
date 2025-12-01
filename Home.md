@@ -57,7 +57,7 @@ Abdul Basit - basit1 -> Admin Operations, Image Uploading and handling, Visual f
 
 Aly Elathy- aelathy -> Filter, Testing, and UML.
 
-Duc Hoang Chau Ngo - duchoang - chauu335 ->
+Duc Hoang Chau Ngo - duchoang - chauu335 -> XML layouts; setup foundation for all fragments, dialog fragments, activities, and implementation for most non-admin operations; bug and visual fixes; minor testing.
 
 Gautam Baiju - kavalloo ->
 
