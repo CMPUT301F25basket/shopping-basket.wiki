@@ -53,7 +53,7 @@ Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes
 
 [Storyboard Sequences](https://github.com/CMPUT301F25basket/shopping-basket/wiki/Storyboard-Sequences)
 
-Abdul Basit - basit1 -> All Admin Operations, Image Uploading and handling, Visual fixes, Bug fixes and Testing.
+Abdul Basit - basit1 -> Admin Operations, Image Uploading and handling, Visual fixes, Bug fixes, Wiki Updates and Testing.
 
 Aly Elathy- aelathy -> Filter, Testing, and UML.
 
