@@ -1,24 +1,30 @@
 ## 1. Sign Up Process
-![Sign Up](https://github.com/user-attachments/assets/19d5f572-73c9-4857-999e-a664e70464f5)
+![Sign Up](https://github.com/user-attachments/assets/63efd454-cd01-40a3-a023-18f1910ed19e)
+
 
 ## 2. Browse and Register for Events
-![Viewing and Joining Events](https://github.com/user-attachments/assets/4983d4d7-0aa3-4b1b-bc9a-42bf2353d5bf)
+![Viewing and Joining Events](https://github.com/user-attachments/assets/87533047-6a60-44e2-b055-749cf5c471a4)
+
 
 ## 3. Post-registration Processes
-![Post-registration Entrant Views](https://github.com/user-attachments/assets/bcb8a24a-0538-419d-b513-6c0e2d19bfbb)
+![Post-registration Entrant Views](https://github.com/user-attachments/assets/a209a717-6a54-4ac7-bae7-10feb5b5dc1b)
+
 
 ## 4. User Profile
-![User Profile Operations](https://github.com/user-attachments/assets/466f4254-ba65-4fb8-b1ec-ee61c25334cb)
-Profile
+<img width="3219" height="2784" alt="User Profile Operations" src="https://github.com/user-attachments/assets/8fcc0c99-367b-4cb3-982a-e3e7b008fa4c" />
+
 
 ## 5. User Inbox
-![Inbox](https://github.com/user-attachments/assets/879783eb-b657-4d8f-a465-c90663449229)
+![Inbox](https://github.com/user-attachments/assets/a1c7daa7-b8ad-4e7a-917a-83403a026790)
+
 
 ## 6. My Event Page
-![My Event Operations](https://github.com/user-attachments/assets/57c80d0b-cd02-47fc-b1e7-ba5d2ccf75cc)
+![My Event Operations](https://github.com/user-attachments/assets/9affd7e9-5994-4679-b4cf-24e4f6acdbba)
+
 
 ## 7. Create Event
-![My Event Overview](https://github.com/user-attachments/assets/d0a121c6-a211-4afa-b08d-d435c9921bc4)
+![My Event Overview](https://github.com/user-attachments/assets/7a74bb01-0841-4546-a104-1a07aaca465e)
+
 
 ## 8. Administrator
-![Admin Controls](https://github.com/user-attachments/assets/c270e49f-17fe-4b58-a081-35204a4e8c0b)
+![Admin Controls](https://github.com/user-attachments/assets/94575d94-1724-4764-aad6-ec38c33a8c0e)
