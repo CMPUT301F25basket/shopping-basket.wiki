@@ -49,6 +49,8 @@ Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes
 
 ## Project Part 4 Deliverables:
 
+[UML Diagram](https://github.com/CMPUT301F25basket/shopping-basket/wiki/UML-Diagram)
+
 [Interface Mockups](https://github.com/CMPUT301F25basket/shopping-basket/wiki/Interface-Mockups)
 
 [Storyboard Sequences](https://github.com/CMPUT301F25basket/shopping-basket/wiki/Storyboard-Sequences)
