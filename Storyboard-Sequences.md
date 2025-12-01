@@ -11,7 +11,7 @@
 
 
 ## 4. User Profile
-<img width="3219" height="2784" alt="User Profile Operations" src="https://github.com/user-attachments/assets/8fcc0c99-367b-4cb3-982a-e3e7b008fa4c" />
+![User Profile Operations](https://github.com/user-attachments/assets/7c7dd791-9324-4059-b0dc-a0682c6639c8)
 
 
 ## 5. User Inbox
