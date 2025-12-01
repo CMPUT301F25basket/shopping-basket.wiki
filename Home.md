@@ -59,4 +59,4 @@ Duc Hoang Chau Ngo - duchoang - chauu335 ->
 
 Gautam Baiju - kavalloo ->
 
-Grayson Passey - gpassey - gray-png ->
+Grayson Passey - gpassey - gray-png -> Entrant list options and displays, invite cancelling, UML updates
