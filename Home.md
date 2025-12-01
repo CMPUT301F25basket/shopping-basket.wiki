@@ -51,7 +51,7 @@ Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes
 
 Abdul Basit - basit1 ->
 
-Aly Elathy- aelathy ->
+Aly Elathy- aelathy -> Filter and Testing
 
 Duc Hoang Chau Ngo - duchoang - chauu335 ->
 
