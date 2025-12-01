@@ -49,7 +49,7 @@ Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes
 
 ## Project Part 4 Deliverables:
 
-Abdul Basit - basit1 -> All Admin Operations, Visual fixes, Bug fixes and Testing.
+Abdul Basit - basit1 -> All Admin Operations, Image Uploading and handling, Visual fixes, Bug fixes and Testing.
 
 Aly Elathy- aelathy -> Filter and Tests
 
