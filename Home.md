@@ -51,7 +51,7 @@ Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes
 
 Abdul Basit - basit1 -> All Admin Operations, Image Uploading and handling, Visual fixes, Bug fixes and Testing.
 
-Aly Elathy- aelathy -> Filter and Tests
+Aly Elathy- aelathy -> Filter, Testing, and UML.
 
 Duc Hoang Chau Ngo - duchoang - chauu335 ->
 
