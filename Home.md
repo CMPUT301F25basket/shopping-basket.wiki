@@ -51,6 +51,8 @@ Grayson Passey - gpassey - gray-png -> Building and Testing of base data classes
 
 [Interface Mockups](https://github.com/CMPUT301F25basket/shopping-basket/wiki/Interface-Mockups)
 
+[Storyboard Sequences](https://github.com/CMPUT301F25basket/shopping-basket/wiki/Storyboard-Sequences)
+
 Abdul Basit - basit1 -> All Admin Operations, Image Uploading and handling, Visual fixes, Bug fixes and Testing.
 
 Aly Elathy- aelathy -> Filter, Testing, and UML.
