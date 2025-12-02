@@ -61,6 +61,6 @@ Aly Elathy- aelathy -> Filter, Testing, and UML.
 
 Duc Hoang Chau Ngo - duchoang - chauu335 -> XML layouts; setup foundation for all fragments, dialog fragments, activities, and implementation for most non-admin operations; bug and visual fixes; minor testing.
 
-Gautam Baiju - kavalloo -> Event History logs, notifications, testing
+Gautam Baiju - kavalloo -> Event History logs, notifications, Creating fully populated event documents in Firestore
 
 Grayson Passey - gpassey - gray-png -> Entrant list options and displays, invite cancelling, UML updates
